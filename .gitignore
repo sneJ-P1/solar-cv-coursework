@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/.prepare-*/
+mlflow/*
+!mlflow/.gitkeep
+
+/data/processed_stratified/
